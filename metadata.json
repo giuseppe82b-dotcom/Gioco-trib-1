@@ -1,0 +1,6 @@
+{
+  "name": "Gioco di Strategia Tribale",
+  "description": "Un gioco di strategia a turni stile Civilization basato su tribù di giocatori con tabellone 10x10, risorse, battaglie a dadi ed eventi imprevisti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
